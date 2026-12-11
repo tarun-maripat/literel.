@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "literel"
+version = "0.1.0"
+description = "A small relational database engine with a B+ tree, SQL parser, query planner and crash-safe transactions"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["database", "sql", "b-plus-tree", "dbms", "storage-engine"]
+
+[project.scripts]
+literel = "literel.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.setuptools]
+packages = ["literel"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
